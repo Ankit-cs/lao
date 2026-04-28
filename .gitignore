@@ -23,4 +23,6 @@ Desktop.ini
 .DS_Store
 
 # Documentation
-detailed.txt
+detailed.txt
+compile_flags.txt
+
